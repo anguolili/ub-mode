@@ -1,6 +1,5 @@
 ---
 name: ub-mode
-disable-model-invocation: true
 description: >
   Follow the reduced principles when writing or changing code. Every change
   follows First Make it Work, then Then Make it Right, then Follow Practice.
