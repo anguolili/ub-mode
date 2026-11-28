@@ -17,4 +17,4 @@
 
 ## Installation
 
-Copy `SKILL.md` into your agent's skills directory as `ub-mode/SKILL.md` (for example `~/.grok/skills/ub-mode/SKILL.md`, `~/.claude/skills/ub-mode/SKILL.md`, or `~/.cursor/skills/ub-mode/SKILL.md`), then invoke `/ub-mode`.
+Copy the [skill directory](skills/ub-mode) into your agent’s skills directory as `ub-mode/`. Invoke `/ub-mode` in Claude Code or `$ub-mode` in Codex.
