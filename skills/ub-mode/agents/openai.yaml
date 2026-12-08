@@ -1,0 +1,3 @@
+interface:
+  display_name: "UB Mode"
+  short_description: "Apply Uncle Bob’s coding principles and quality checks"
